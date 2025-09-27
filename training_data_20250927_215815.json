@@ -1,0 +1,386 @@
+[
+  {
+    "question": "查询customers表的所有数据",
+    "sql": "SELECT * FROM customers",
+    "ddl": "",
+    "documentation": "customers表的基础查询",
+    "category": "basic_query",
+    "auto_generated": true
+  },
+  {
+    "question": "统计customers表的记录数",
+    "sql": "SELECT COUNT(*) FROM customers",
+    "ddl": "",
+    "documentation": "customers表的基础查询",
+    "category": "basic_query",
+    "auto_generated": true
+  },
+  {
+    "question": "查看customers表的结构",
+    "sql": "DESCRIBE customers",
+    "ddl": "",
+    "documentation": "customers表的基础查询",
+    "category": "basic_query",
+    "auto_generated": true
+  },
+  {
+    "question": "查询order_items表的所有数据",
+    "sql": "SELECT * FROM order_items",
+    "ddl": "",
+    "documentation": "order_items表的基础查询",
+    "category": "basic_query",
+    "auto_generated": true
+  },
+  {
+    "question": "统计order_items表的记录数",
+    "sql": "SELECT COUNT(*) FROM order_items",
+    "ddl": "",
+    "documentation": "order_items表的基础查询",
+    "category": "basic_query",
+    "auto_generated": true
+  },
+  {
+    "question": "查看order_items表的结构",
+    "sql": "DESCRIBE order_items",
+    "ddl": "",
+    "documentation": "order_items表的基础查询",
+    "category": "basic_query",
+    "auto_generated": true
+  },
+  {
+    "question": "查询order_items表和orders表的关联数据",
+    "sql": "SELECT * FROM order_items t1 JOIN orders t2 ON t1.order_id = t2.id",
+    "ddl": "",
+    "documentation": "order_items和orders表的关联查询",
+    "category": "join_query",
+    "auto_generated": true
+  },
+  {
+    "question": "查询order_items表和products表的关联数据",
+    "sql": "SELECT * FROM order_items t1 JOIN products t2 ON t1.product_id = t2.id",
+    "ddl": "",
+    "documentation": "order_items和products表的关联查询",
+    "category": "join_query",
+    "auto_generated": true
+  },
+  {
+    "question": "查询orders表的所有数据",
+    "sql": "SELECT * FROM orders",
+    "ddl": "",
+    "documentation": "orders表的基础查询",
+    "category": "basic_query",
+    "auto_generated": true
+  },
+  {
+    "question": "统计orders表的记录数",
+    "sql": "SELECT COUNT(*) FROM orders",
+    "ddl": "",
+    "documentation": "orders表的基础查询",
+    "category": "basic_query",
+    "auto_generated": true
+  },
+  {
+    "question": "查看orders表的结构",
+    "sql": "DESCRIBE orders",
+    "ddl": "",
+    "documentation": "orders表的基础查询",
+    "category": "basic_query",
+    "auto_generated": true
+  },
+  {
+    "question": "查询orders表和customers表的关联数据",
+    "sql": "SELECT * FROM orders t1 JOIN customers t2 ON t1.customer_id = t2.id",
+    "ddl": "",
+    "documentation": "orders和customers表的关联查询",
+    "category": "join_query",
+    "auto_generated": true
+  },
+  {
+    "question": "查询products表的所有数据",
+    "sql": "SELECT * FROM products",
+    "ddl": "",
+    "documentation": "products表的基础查询",
+    "category": "basic_query",
+    "auto_generated": true
+  },
+  {
+    "question": "统计products表的记录数",
+    "sql": "SELECT COUNT(*) FROM products",
+    "ddl": "",
+    "documentation": "products表的基础查询",
+    "category": "basic_query",
+    "auto_generated": true
+  },
+  {
+    "question": "查看products表的结构",
+    "sql": "DESCRIBE products",
+    "ddl": "",
+    "documentation": "products表的基础查询",
+    "category": "basic_query",
+    "auto_generated": true
+  },
+  {
+    "question": "统计customers表中id列的总和",
+    "sql": "SELECT SUM(id) FROM customers",
+    "ddl": "",
+    "documentation": "customers表id列的聚合查询",
+    "category": "aggregation",
+    "auto_generated": true
+  },
+  {
+    "question": "统计customers表中id列的平均值",
+    "sql": "SELECT AVG(id) FROM customers",
+    "ddl": "",
+    "documentation": "customers表id列的平均值查询",
+    "category": "aggregation",
+    "auto_generated": true
+  },
+  {
+    "question": "统计customers表中age列的总和",
+    "sql": "SELECT SUM(age) FROM customers",
+    "ddl": "",
+    "documentation": "customers表age列的聚合查询",
+    "category": "aggregation",
+    "auto_generated": true
+  },
+  {
+    "question": "统计customers表中age列的平均值",
+    "sql": "SELECT AVG(age) FROM customers",
+    "ddl": "",
+    "documentation": "customers表age列的平均值查询",
+    "category": "aggregation",
+    "auto_generated": true
+  },
+  {
+    "question": "按customers表中name列分组统计",
+    "sql": "SELECT name, COUNT(*) FROM customers GROUP BY name",
+    "ddl": "",
+    "documentation": "customers表name列的分组统计查询",
+    "category": "group_by",
+    "auto_generated": true
+  },
+  {
+    "question": "按customers表中email列分组统计",
+    "sql": "SELECT email, COUNT(*) FROM customers GROUP BY email",
+    "ddl": "",
+    "documentation": "customers表email列的分组统计查询",
+    "category": "group_by",
+    "auto_generated": true
+  },
+  {
+    "question": "按customers表中city列分组统计",
+    "sql": "SELECT city, COUNT(*) FROM customers GROUP BY city",
+    "ddl": "",
+    "documentation": "customers表city列的分组统计查询",
+    "category": "group_by",
+    "auto_generated": true
+  },
+  {
+    "question": "统计order_items表中id列的总和",
+    "sql": "SELECT SUM(id) FROM order_items",
+    "ddl": "",
+    "documentation": "order_items表id列的聚合查询",
+    "category": "aggregation",
+    "auto_generated": true
+  },
+  {
+    "question": "统计order_items表中id列的平均值",
+    "sql": "SELECT AVG(id) FROM order_items",
+    "ddl": "",
+    "documentation": "order_items表id列的平均值查询",
+    "category": "aggregation",
+    "auto_generated": true
+  },
+  {
+    "question": "统计order_items表中order_id列的总和",
+    "sql": "SELECT SUM(order_id) FROM order_items",
+    "ddl": "",
+    "documentation": "order_items表order_id列的聚合查询",
+    "category": "aggregation",
+    "auto_generated": true
+  },
+  {
+    "question": "统计order_items表中order_id列的平均值",
+    "sql": "SELECT AVG(order_id) FROM order_items",
+    "ddl": "",
+    "documentation": "order_items表order_id列的平均值查询",
+    "category": "aggregation",
+    "auto_generated": true
+  },
+  {
+    "question": "统计order_items表中product_id列的总和",
+    "sql": "SELECT SUM(product_id) FROM order_items",
+    "ddl": "",
+    "documentation": "order_items表product_id列的聚合查询",
+    "category": "aggregation",
+    "auto_generated": true
+  },
+  {
+    "question": "统计order_items表中product_id列的平均值",
+    "sql": "SELECT AVG(product_id) FROM order_items",
+    "ddl": "",
+    "documentation": "order_items表product_id列的平均值查询",
+    "category": "aggregation",
+    "auto_generated": true
+  },
+  {
+    "question": "统计order_items表中quantity列的总和",
+    "sql": "SELECT SUM(quantity) FROM order_items",
+    "ddl": "",
+    "documentation": "order_items表quantity列的聚合查询",
+    "category": "aggregation",
+    "auto_generated": true
+  },
+  {
+    "question": "统计order_items表中quantity列的平均值",
+    "sql": "SELECT AVG(quantity) FROM order_items",
+    "ddl": "",
+    "documentation": "order_items表quantity列的平均值查询",
+    "category": "aggregation",
+    "auto_generated": true
+  },
+  {
+    "question": "按order_items表中unit_price列分组统计",
+    "sql": "SELECT unit_price, COUNT(*) FROM order_items GROUP BY unit_price",
+    "ddl": "",
+    "documentation": "order_items表unit_price列的分组统计查询",
+    "category": "group_by",
+    "auto_generated": true
+  },
+  {
+    "question": "按order_items表中subtotal列分组统计",
+    "sql": "SELECT subtotal, COUNT(*) FROM order_items GROUP BY subtotal",
+    "ddl": "",
+    "documentation": "order_items表subtotal列的分组统计查询",
+    "category": "group_by",
+    "auto_generated": true
+  },
+  {
+    "question": "统计orders表中id列的总和",
+    "sql": "SELECT SUM(id) FROM orders",
+    "ddl": "",
+    "documentation": "orders表id列的聚合查询",
+    "category": "aggregation",
+    "auto_generated": true
+  },
+  {
+    "question": "统计orders表中id列的平均值",
+    "sql": "SELECT AVG(id) FROM orders",
+    "ddl": "",
+    "documentation": "orders表id列的平均值查询",
+    "category": "aggregation",
+    "auto_generated": true
+  },
+  {
+    "question": "统计orders表中customer_id列的总和",
+    "sql": "SELECT SUM(customer_id) FROM orders",
+    "ddl": "",
+    "documentation": "orders表customer_id列的聚合查询",
+    "category": "aggregation",
+    "auto_generated": true
+  },
+  {
+    "question": "统计orders表中customer_id列的平均值",
+    "sql": "SELECT AVG(customer_id) FROM orders",
+    "ddl": "",
+    "documentation": "orders表customer_id列的平均值查询",
+    "category": "aggregation",
+    "auto_generated": true
+  },
+  {
+    "question": "按orders表中order_date列分组统计",
+    "sql": "SELECT order_date, COUNT(*) FROM orders GROUP BY order_date",
+    "ddl": "",
+    "documentation": "orders表order_date列的分组统计查询",
+    "category": "group_by",
+    "auto_generated": true
+  },
+  {
+    "question": "按orders表中total_amount列分组统计",
+    "sql": "SELECT total_amount, COUNT(*) FROM orders GROUP BY total_amount",
+    "ddl": "",
+    "documentation": "orders表total_amount列的分组统计查询",
+    "category": "group_by",
+    "auto_generated": true
+  },
+  {
+    "question": "按orders表中status列分组统计",
+    "sql": "SELECT status, COUNT(*) FROM orders GROUP BY status",
+    "ddl": "",
+    "documentation": "orders表status列的分组统计查询",
+    "category": "group_by",
+    "auto_generated": true
+  },
+  {
+    "question": "统计products表中id列的总和",
+    "sql": "SELECT SUM(id) FROM products",
+    "ddl": "",
+    "documentation": "products表id列的聚合查询",
+    "category": "aggregation",
+    "auto_generated": true
+  },
+  {
+    "question": "统计products表中id列的平均值",
+    "sql": "SELECT AVG(id) FROM products",
+    "ddl": "",
+    "documentation": "products表id列的平均值查询",
+    "category": "aggregation",
+    "auto_generated": true
+  },
+  {
+    "question": "按products表中name列分组统计",
+    "sql": "SELECT name, COUNT(*) FROM products GROUP BY name",
+    "ddl": "",
+    "documentation": "products表name列的分组统计查询",
+    "category": "group_by",
+    "auto_generated": true
+  },
+  {
+    "question": "按products表中price列分组统计",
+    "sql": "SELECT price, COUNT(*) FROM products GROUP BY price",
+    "ddl": "",
+    "documentation": "products表price列的分组统计查询",
+    "category": "group_by",
+    "auto_generated": true
+  },
+  {
+    "question": "按products表中category列分组统计",
+    "sql": "SELECT category, COUNT(*) FROM products GROUP BY category",
+    "ddl": "",
+    "documentation": "products表category列的分组统计查询",
+    "category": "group_by",
+    "auto_generated": true
+  },
+  {
+    "question": "分析客户订单统计",
+    "sql": "SELECT c.name, email, COUNT(o.id) as order_count FROM customers c LEFT JOIN orders o ON c.id = o.customer_id GROUP BY c.id",
+    "ddl": "",
+    "documentation": "客户订单关系分析",
+    "category": "business_analysis",
+    "auto_generated": true
+  },
+  {
+    "question": "统计产品销售情况",
+    "sql": "SELECT p.name, price, SUM(oi.quantity) as total_sold, SUM(oi.subtotal) as total_revenue FROM products p JOIN order_items oi ON p.id = oi.product_id GROUP BY p.id",
+    "ddl": "",
+    "documentation": "产品销售统计分析",
+    "category": "business_analysis",
+    "auto_generated": true
+  },
+  {
+    "question": "分析customers表的时间趋势",
+    "sql": "SELECT DATE_FORMAT(created_at, '%Y-%m') as period, COUNT(*) as count FROM customers GROUP BY period ORDER BY period",
+    "ddl": "",
+    "documentation": "customers表的时间序列分析",
+    "category": "time_analysis",
+    "auto_generated": true
+  },
+  {
+    "question": "分析orders表的时间趋势",
+    "sql": "SELECT DATE_FORMAT(order_date, '%Y-%m') as period, COUNT(*) as count FROM orders GROUP BY period ORDER BY period",
+    "ddl": "",
+    "documentation": "orders表的时间序列分析",
+    "category": "time_analysis",
+    "auto_generated": true
+  }
+]

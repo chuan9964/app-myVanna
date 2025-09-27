@@ -1,0 +1,11 @@
+[
+  {
+    "question": "测试问题：查询测试数据",
+    "sql": "SELECT * FROM test_table",
+    "ddl": "",
+    "documentation": "这是一个测试查询",
+    "category": "test",
+    "priority": "medium",
+    "source": "user_added"
+  }
+]

@@ -1,0 +1,11 @@
+flask
+vanna[chromadb]
+db-dtypes
+python-dotenv
+zai
+pymysql
+sqlalchemy
+pandas
+chromadb
+plotly
+numpy

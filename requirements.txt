@@ -1,0 +1,23 @@
+# Vanna项目依赖包
+# 核心框架
+vanna[chromadb]
+flask
+python-dotenv
+
+# 数据库相关
+pymysql
+sqlalchemy
+pandas
+
+# AI相关
+zai
+
+# 向量数据库
+chromadb
+
+# 数据可视化
+plotly
+numpy
+
+# 其他工具
+db-dtypes
